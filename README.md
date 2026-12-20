@@ -265,3 +265,13 @@ pyinstaller --noconfirm --onefile --noconsole ^
 - 设备识别依赖 DHCP 租约和 ARP 表；使用 MAC 随机化的设备（如部分手机）在重连后可能显示为新设备。
 - 仅统计 IPv4；IPv6 连接不计入设备与服务明细（WAN 总量仍包含）。
 - 设备流量为采样推算，适合看趋势和排行，不适合当作计费级精确账单。
+
+---
+
+## 许可
+
+本项目以 **MIT + NO CLAUDE License (MITNC-1.0)** 授权发布，SPDX 标识 `LicenseRef-MITNC-1.0`，全文见 [LICENSE](LICENSE)。
+
+- 基于 MIT 条款：允许复制、修改、合并、发布、分发、再许可和销售，需保留版权与许可声明。
+- 明确排除 Anthropic, PBC 及其关联方（含 Claude、Claude Code、ClaudeBot 等爬虫、训练/评测管道与内部研究模型），不向其授予任何权利，并保留文本与数据挖掘权利。
+- 属于源码可用（source-available）许可，不属于 OSI 认可的开源许可。
